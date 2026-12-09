@@ -57,8 +57,10 @@ that runs beside it.
 or Auto Merge for the whole app, a project, or one task. The Work tab shows each
 task's issues, PRs, review threads, and CI checks, with a countdown to green.
 A conflicted branch gets a one-click rebase, a PR that has fallen behind gets an
-Update button, and a failed merge goes straight to the agent to fix. Turn on Auto Fix and an idle task starts its
-own Fix CI or review round, then stops after three in a row so it never loops.
+Update button, and a failed merge goes straight to the agent to fix. The Pull
+Requests tab shows the base branch's merge queue or merge train, and where your
+PR sits in it. Turn on Auto Fix and an idle task starts its own Fix CI or review
+round, then stops after three in a row so it never loops.
 
 💬 **Review in both directions.** Select text in a diff, a file, or a document, or
 pin a comment to a point on an image, and send it all to the agent as one
@@ -66,14 +68,19 @@ review. Select a line the agent wrote and choose Reply to Agent to answer it
 with the text quoted. Approve a spec or pick between proposed options with buttons under the
 document. Point a review agent at any PR and it checks the diff, threads, CI,
 dependencies, security, and your repo's `principles.md`, then posts its findings
-if you allow it. The Changes tab remembers which files you have viewed, so
+if you allow it. Run `switchboard` with a PR or MR URL on the command line to open
+a Review task for it. The Changes tab remembers which files you have viewed, so
 Changes Since Viewed shows only what is new. Review Cadence lets you decide
 when an agent stops for your review, or leave that call to the agent.
 
 🖼️ **See the work, not a transcript.** Agents open their plans, screenshots, PDFs,
 and live previews as tabs beside the session, and add Mermaid diagrams and
-charts where a picture makes the point. Markdown renders with focus mode, find,
-text zoom, and PDF export. Split any pane on any edge to keep it all in view.
+charts where a picture makes the point. A Compare tab shows a before and after
+side by side or inline, so the agent never pastes both versions. Preview tabs
+keep their state when you switch away, sign-in popups work inside them, and
+Page Appearance flips a page between light and dark. Markdown renders with
+focus mode, find, text zoom, and PDF export, and its issue and PR links open in
+the built-in forge viewer. Split any pane on any edge to keep it all in view.
 
 ✍️ **Edit beside the agent.** Any text file in a worktree opens in an Editor tab
 that saves as you type and merges the agent's changes with yours. Switch to
@@ -87,13 +94,17 @@ and every new worktree sets itself up the same way: install commands, the
 `.env` files git never tracked, dev-server tabs already running, the
 architecture doc already open, plus the project's merge mode, branch prefix,
 and thinking effort. Run commands put Run, Stop, Restart, and Open Preview for
-each dev server in the tab bar, and every task gets its own block of ports, so
-parallel worktrees never fight over `localhost:3000`.
+each dev server in the tab bar, and agents drive the same commands and read
+their output instead of starting a second server. Every task gets its own block
+of ports, so parallel worktrees never fight over `localhost:3000`. A Skills tab
+on each project picks which installed skills its tasks load, and shows what
+each one costs in context.
 
 🧭 **Agents that know where they are.** Switchboard hands each session its own MCP
 tools and built-in skills, so an agent can look up its task and pull request,
 see what its siblings are touching, message other tasks, ask for a review, and
-show you its work, instead of guessing from the branch name.
+show you its work, instead of guessing from the branch name. Its step list stays
+with the task, so you see how far it has got even after a restart.
 
 🔐 **Secrets that stay out of the chat.** When an agent needs an API key, a
 certificate, or another secret, it asks through a secure Secrets form. The value goes to a
