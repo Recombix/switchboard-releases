@@ -49,12 +49,14 @@ how many are waiting.
 batch of them. Give a task a queue of issues and it works through them one PR at
 a time. Set up a Dispatcher and labelled issues turn into running tasks on their
 own, held back by queue and usage limits. Schedules start recurring work at the
-time you choose, and only a run with something to report asks for your
-attention. An agent can even hand an ordered queue of issues to a fresh task
+time you choose, in any task mode, and only a run with something to report
+asks for your attention. An agent can even hand an ordered queue of issues to a fresh task
 that runs beside it.
 
 🔀 **Pull requests that look after themselves.** Choose Draft Only, Manual Merge,
-or Auto Merge for the whole app, a project, or one task. The Work tab shows each
+or Auto Merge for the whole app, a project, or one task. Agents open a draft
+pull request early, so you can follow along, and mark it ready once the tests
+and checks pass. The Work tab shows each
 task's issues, PRs, review threads, and CI checks, with a countdown to green.
 A conflicted branch gets a one-click rebase, a PR that has fallen behind gets an
 Update button, and a failed merge goes straight to the agent to fix. The Pull
@@ -118,7 +120,8 @@ place.
 ☕ **Built for long days.** Switchboard keeps your Mac awake while agents work,
 with a battery floor. A Work Report sums up what you shipped today or this week.
 A command palette reaches almost everything, Back and Forward retrace your
-steps in each window, and one window lists every keyboard shortcut. A hotkey
+steps in each window, and keyboard shortcuts move between tabs, tasks, and
+split panes, with one window that lists them all. A hotkey
 terminal drops down over any app, and `switchboard://new-task` links start a
 task from a script or doc.
 
