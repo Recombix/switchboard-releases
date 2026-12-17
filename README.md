@@ -35,7 +35,8 @@ When they finish, Switchboard carries each one through review, CI, and merge.
 If an agent wanders onto the wrong branch, Switchboard puts it back.
 
 🤖 **Your choice of agent.** Pick Claude Code, Codex, or OpenCode for each task,
-and set how hard it thinks. Start a task to build, debug, propose solutions,
+and set how hard it thinks. Give each project its own named Claude Code, Codex,
+or OpenCode account, so work and personal logins never mix. Start a task to build, debug, propose solutions,
 answer a question, file issues, review a PR, or start blank on any PR's branch.
 
 👀 **The whole fleet at a glance.** Live status on every agent: which are working,
@@ -98,7 +99,9 @@ architecture doc already open, plus the project's merge mode, branch prefix,
 and thinking effort. Run commands put Run, Stop, Restart, and Open Preview for
 each dev server in the tab bar, and agents drive the same commands and read
 their output instead of starting a second server. Every task gets its own block
-of ports, so parallel worktrees never fight over `localhost:3000`. A Skills tab
+of ports, so parallel worktrees never fight over `localhost:3000`. If a setup
+fails, Fix With Agent starts an agent that repairs it and runs the setup again.
+A Skills tab
 on each project picks which installed skills its tasks load, and shows what
 each one costs in context.
 
