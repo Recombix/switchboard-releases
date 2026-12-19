@@ -46,6 +46,12 @@ cost, and how much of your Claude and Codex usage is left, right in the menu bar
 One shortcut jumps to the next task that needs you, and the status bar counts
 how many are waiting.
 
+🎧 **One agent that sees every project.** Start the Operator, a Claude Code
+session that belongs to the window and not to a repository. Ask it how your
+tasks are doing or how your projects fit together. It reads every project in the
+window, opens documents beside its terminal, and fills in the New Task form for
+you to start. It has no shell and cannot change your code.
+
 🎯 **From issue to merged PR.** Start a task from a GitHub or GitLab issue, or a
 batch of them. Give a task a queue of issues and it works through them one PR at
 a time. Set up a Dispatcher and labelled issues turn into running tasks on their
