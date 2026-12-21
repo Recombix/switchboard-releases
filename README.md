@@ -53,7 +53,11 @@ issues, pull requests and failed check logs of every project in the window,
 opens documents in the full document viewer, and starts tasks for you once you
 approve the project, mode and brief it shows you. It can ask for spikes, short
 tasks that answer one question with a command, and you choose in Settings
-whether each one needs your approval. It can file issues and comment on them,
+whether each one needs your approval. For bigger goals it proposes a plan of
+Build, Debug, and Spike tasks across your projects. Nothing starts until you
+approve the plan, and then each step starts when the steps it waits for are done.
+Build and Debug tasks in a plan ask the Operator their questions first, and it
+answers them or passes them on to you. It can file issues and comment on them,
 and always asks before it posts. It follows your Permission Mode, has no shell
 and cannot change your code.
 
@@ -82,8 +86,11 @@ review. Select a line the agent wrote and choose Reply to Agent to answer it
 with the text quoted. Approve a spec or pick between proposed options with buttons under the
 document. Point a review agent at any PR and it checks the diff, threads, CI,
 dependencies, security, and your repo's `principles.md`, then posts its findings
-if you allow it. Run `switchboard` with a PR or MR URL on the command line to open
-a Review task for it. The Changes tab remembers which files you have viewed, so
+if you allow it. Turn on Auto-Review for a project and Switchboard starts a
+review task for each PR that asks for your review, up to a limit you set, then
+closes the task when the PR merges or closes. You start the review of a PR from
+a fork yourself. Run `switchboard` with a PR or MR URL on the command line to
+open a Review task for it. The Changes tab remembers which files you have viewed, so
 Changes Since Viewed shows only what is new. Review Cadence lets you decide
 when an agent stops for your review, or leave that call to the agent.
 
