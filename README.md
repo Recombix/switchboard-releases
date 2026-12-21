@@ -48,9 +48,11 @@ how many are waiting.
 
 🎧 **One agent that sees every project.** Start the Operator, a Claude Code
 session that belongs to the window and not to a repository. Ask it how your
-tasks are doing or how your projects fit together. It reads every project in the
-window, opens documents beside its terminal, and fills in the New Task form for
-you to start. It has no shell and cannot change your code.
+tasks are doing or how your projects fit together. It reads the code, history,
+issues, pull requests and failed check logs of every project in the window,
+opens documents beside its terminal, and fills in the New Task form for you to
+start. It can file issues and comment on them, and always asks before it posts.
+It follows your Permission Mode, has no shell and cannot change your code.
 
 🎯 **From issue to merged PR.** Start a task from a GitHub or GitLab issue, or a
 batch of them. Give a task a queue of issues and it works through them one PR at
