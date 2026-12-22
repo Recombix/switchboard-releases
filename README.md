@@ -38,6 +38,8 @@ If an agent wanders onto the wrong branch, Switchboard puts it back.
 and set how hard it thinks. Give each project its own named Claude Code, Codex,
 or OpenCode account, so work and personal logins never mix. Start a task to build, debug, propose solutions,
 answer a question, file issues, review a PR, or start blank on any PR's branch.
+Start a Spike to investigate an issue: the agent answers with a comment on the
+issue and opens no pull request. Drop files on the New Task form to attach them.
 
 👀 **The whole fleet at a glance.** Live status on every agent: which are working,
 which are asking you something, which are blocked, and which have finished and
@@ -66,7 +68,8 @@ batch of them. Give a task a queue of issues and it works through them one PR at
 a time. Set up a Dispatcher and labelled issues turn into running tasks on their
 own, held back by queue and usage limits. Schedules start recurring work at the
 time you choose, in any task mode, and only a run with something to report
-asks for your attention. An agent can even hand an ordered queue of issues to a fresh task
+asks for your attention. A dispatcher lane or a schedule can start Spikes, so
+labelled issues get an answer and not a PR. An agent can even hand an ordered queue of issues to a fresh task
 that runs beside it.
 
 🔀 **Pull requests that look after themselves.** Choose Draft Only, Manual Merge,
