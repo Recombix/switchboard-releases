@@ -126,6 +126,12 @@ A Skills tab
 on each project picks which installed skills its tasks load, and shows what
 each one costs in context.
 
+🧹 **Cleans up after itself.** Close a task and Switchboard stops the background
+processes left in its worktree, removes the worktree, and deletes the branches
+that task merged. Orphaned Worktrees finds the leftovers no task owns and tells
+you when they hold 1 GB or more, and Settings lists old task branches you can
+delete.
+
 🧭 **Agents that know where they are.** Switchboard hands each session its own MCP
 tools and built-in skills, so an agent can look up its task and pull request,
 see what its siblings are touching, message other tasks, ask for a review, and
@@ -168,7 +174,7 @@ Either way, the app keeps itself up to date from there.
 ## ✅ Requirements
 
 - 🍎 macOS 12 or later on Apple Silicon
-- 🤖 At least one agent CLI: Claude Code, Codex, or OpenCode
+- 🤖 At least one agent CLI: Claude Code, Codex, or OpenCode (2.6.0 or later)
 - 🐙 Optional: the `gh` or `glab` CLI for issues, pull requests, and reviews on
   GitHub or GitLab (self-hosted GitLab included)
 - 🔐 Optional: an SSH host for remote tasks
