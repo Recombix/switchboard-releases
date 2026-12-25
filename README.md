@@ -91,7 +91,8 @@ document. Point a review agent at any PR and it checks the diff, threads, CI,
 dependencies, security, and your repo's `principles.md`, then posts its findings
 if you allow it. Turn on Auto-Review for a project and Switchboard starts a
 review task for each PR that asks for your review, up to a limit you set, then
-closes the task when the PR merges or closes. You start the review of a PR from
+closes the task when its review is posted or the PR merges or closes. Act on a
+review task and it becomes yours to keep. You start the review of a PR from
 a fork yourself. Run `switchboard` with a PR or MR URL on the command line to
 open a Review task for it. The Changes tab remembers which files you have viewed, so
 Changes Since Viewed shows only what is new. Review Cadence lets you decide
@@ -119,7 +120,8 @@ and every new worktree sets itself up the same way: install commands, the
 architecture doc already open, plus the project's merge mode, branch prefix,
 and thinking effort. Run commands put Run, Stop, Restart, and Open Preview for
 each dev server in the tab bar, and agents drive the same commands and read
-their output instead of starting a second server. Every task gets its own block
+their output instead of starting a second server. Agents can read a task's
+terminal tabs too, so they see a command's result or a dev server's log. Every task gets its own block
 of ports, so parallel worktrees never fight over `localhost:3000`. If a setup
 fails, Fix With Agent starts an agent that repairs it and runs the setup again.
 A Skills tab
