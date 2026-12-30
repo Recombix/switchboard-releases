@@ -59,7 +59,8 @@ whether each one needs your approval. For bigger goals it proposes a plan of
 Build, Debug, and Spike tasks across your projects. Nothing starts until you
 approve the plan, and then each step starts when the steps it waits for are done.
 Build and Debug tasks in a plan ask the Operator their questions first, and it
-answers them or passes them on to you. It can file issues and comment on them,
+answers them or passes them on to you. Any task can send the Operator a one-off
+message, and the Operator replies to that task once you approve the reply. It can file issues and comment on them,
 and always asks before it posts. It follows your Permission Mode, has no shell
 and cannot change your code.
 
